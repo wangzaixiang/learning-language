@@ -1,0 +1,50 @@
+[book]
+title = "Python for JavaScript Developers"
+description = "A comprehensive comparison between JavaScript and Python to help JavaScript developers learn Python"
+authors = ["JavaScript to Python Guide"]
+language = "zh"
+multilingual = false
+src = "src"
+
+[preprocessor.links]
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+curly-quotes = true
+mathjax-support = false
+copy-fonts = true
+google-analytics = ""
+additional-css = []
+additional-js = []
+no-section-label = false
+git-repository-url = ""
+edit-url-template = ""
+site-url = ""
+cname = ""
+input-404 = ""
+
+[output.html.print]
+enable = true
+page-break = true
+
+[output.html.fold]
+enable = false
+level = 0
+
+[output.html.playground]
+editable = false
+copy-js = true
+line-numbers = false
+
+[output.html.search]
+enable = true
+limit-results = 30
+teaser-word-count = 30
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 1
+boost-paragraph = 1
+expand = true
+heading-split-level = 3
+copy-js = true
